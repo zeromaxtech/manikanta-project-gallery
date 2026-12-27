@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Sample villa floor plan</title>
+  <desc id="desc">Illustrative villa layout with a central courtyard and garden.</desc>
+  <rect width="1200" height="800" fill="#191816"/>
+  <g fill="none" stroke="#c7a66a" stroke-width="5">
+    <rect x="100" y="90" width="1000" height="620"/>
+    <path d="M100 390h1000M450 90v300M760 390v320M450 540H100M250 390v320"/>
+    <rect x="490" y="420" width="220" height="180"/>
+    <path d="M100 170h130M100 170v130M1100 170H970M1100 170v130M100 630h130M100 630V500M1100 630H970M1100 630V500"/>
+  </g>
+  <g fill="#eee8dc" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="275" y="245" font-size="30">MAIN BEDROOM</text><text x="275" y="285" font-size="22">14 ft × 12 ft</text>
+    <text x="800" y="245" font-size="30">DINING</text><text x="800" y="285" font-size="22">14 ft × 12 ft</text>
+    <text x="180" y="490" font-size="26">KITCHEN</text><text x="180" y="530" font-size="22">12 ft × 10 ft</text>
+    <text x="930" y="550" font-size="30">LIVING</text><text x="930" y="590" font-size="22">18 ft × 14 ft</text>
+    <text x="600" y="490" font-size="24">COURTYARD</text>
+    <text x="600" y="755" font-size="18" fill="#c7a66a">SAMPLE PLAN · REPLACE WITH APPROVED DRAWING</text>
+  </g>
+</svg>

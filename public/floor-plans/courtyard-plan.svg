@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Sample courtyard apartment floor plan</title>
+  <desc id="desc">Illustrative apartment layout with living room, bedrooms, kitchen and courtyard.</desc>
+  <rect width="1200" height="800" fill="#191816"/>
+  <g fill="none" stroke="#c7a66a" stroke-width="5">
+    <rect x="100" y="90" width="1000" height="620"/>
+    <path d="M100 390h1000M570 90v300M790 390v320M570 540H100M360 390v320"/>
+    <rect x="410" y="420" width="250" height="180"/>
+    <path d="M100 170h130M100 170v130M1100 170H970M1100 170v130M100 630h130M100 630V500M1100 630H970M1100 630V500"/>
+  </g>
+  <g fill="#eee8dc" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="335" y="245" font-size="30">BEDROOM</text><text x="335" y="285" font-size="22">12 ft × 10 ft</text>
+    <text x="835" y="245" font-size="30">BEDROOM</text><text x="835" y="285" font-size="22">12 ft × 10 ft</text>
+    <text x="250" y="490" font-size="30">KITCHEN</text><text x="250" y="530" font-size="22">10 ft × 8 ft</text>
+    <text x="900" y="550" font-size="30">LIVING</text><text x="900" y="590" font-size="22">14 ft × 12 ft</text>
+    <text x="535" y="485" font-size="24">COURTYARD</text>
+    <text x="600" y="755" font-size="18" fill="#c7a66a">SAMPLE PLAN · REPLACE WITH APPROVED DRAWING</text>
+  </g>
+</svg>

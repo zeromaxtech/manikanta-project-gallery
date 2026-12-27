@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">Sample commercial floor plan</title>
+  <desc id="desc">Illustrative commercial layout with frontage, office floor and service core.</desc>
+  <rect width="1200" height="800" fill="#191816"/>
+  <g fill="none" stroke="#c7a66a" stroke-width="5">
+    <rect x="100" y="90" width="1000" height="620"/>
+    <path d="M100 470h1000M720 90v380M450 470v240M820 470v240"/>
+    <path d="M100 170h130M100 170v130M1100 170H970M1100 170v130M100 630h130M100 630V500M1100 630H970M1100 630V500"/>
+  </g>
+  <g fill="#eee8dc" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="410" y="260" font-size="30">GROUND FLOOR UNIT</text><text x="410" y="300" font-size="22">30 ft × 20 ft</text>
+    <text x="910" y="260" font-size="30">SERVICE CORE</text>
+    <text x="275" y="580" font-size="26">OFFICE</text><text x="635" y="580" font-size="26">MEETING</text><text x="960" y="580" font-size="26">LOBBY</text>
+    <text x="600" y="755" font-size="18" fill="#c7a66a">SAMPLE PLAN · REPLACE WITH APPROVED DRAWING</text>
+  </g>
+</svg>
