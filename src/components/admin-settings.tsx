@@ -42,8 +42,8 @@ export function AdminSettings({ settings }: { settings: SiteSettings }) {
     onError: (error) => toast.error(error instanceof Error ? error.message : "Could not upload logo"),
   });
 
-  const updateTranslation = (language: Exclude<Language, "en">, field: "tagline" | "aboutText", value: string) => {
-    setTranslations((current) => ({ ...current, [language]: { ...current[language], [field]: value } }));
+  const updateTranslation = (language: Exclude<Language, "en">, field: "tagline" | "aboutText" | "services", value: string) => {
+    setTranslations((current) => ({ ...current, [language]: { ...current[language], [field]: field === "services" ? value.split("\n") : value } }));
   };
 
   const submit = (event: FormEvent) => {
@@ -54,7 +54,13 @@ export function AdminSettings({ settings }: { settings: SiteSettings }) {
       aboutText,
       services: servicesText.split("\n").map((service) => service.trim()).filter(Boolean),
       contactNumber: contactNumber.trim() || null,
-      translations,
+      translations: {
+        ...translations,
+        ...Object.fromEntries((["hi", "te"] as const).map((language) => [language, {
+          ...translations[language],
+          services: (translations[language]?.services ?? []).map((service) => service.trim()).filter(Boolean),
+        }])),
+      },
     });
   };
 
@@ -91,7 +97,7 @@ export function AdminSettings({ settings }: { settings: SiteSettings }) {
       <details className="rounded-sm border border-border bg-card p-5">
         <summary className="cursor-pointer text-sm font-medium text-foreground">Hindi and Telugu settings translations</summary>
         <div className="mt-6 grid gap-6 md:grid-cols-2">
-          {(["hi", "te"] as const).map((language) => <div key={language} className="space-y-4"><p className="text-xs uppercase tracking-[0.2em] text-gold">{language === "hi" ? "Hindi" : "Telugu"}</p><label className="block text-sm">Tagline<input value={translations[language]?.tagline ?? ""} onChange={(event) => updateTranslation(language, "tagline", event.target.value)} className="mt-2 w-full rounded-sm border border-input bg-background px-3 py-3 text-foreground outline-hidden focus:border-gold" /></label><label className="block text-sm">About text<textarea rows={4} value={translations[language]?.aboutText ?? ""} onChange={(event) => updateTranslation(language, "aboutText", event.target.value)} className="mt-2 w-full resize-y rounded-sm border border-input bg-background px-3 py-3 text-foreground outline-hidden focus:border-gold" /></label></div>)}
+          {(["hi", "te"] as const).map((language) => <div key={language} className="space-y-4"><p className="text-xs uppercase tracking-[0.2em] text-gold">{language === "hi" ? "Hindi" : "Telugu"}</p><label className="block text-sm">Tagline<input value={translations[language]?.tagline ?? ""} onChange={(event) => updateTranslation(language, "tagline", event.target.value)} className="mt-2 w-full rounded-sm border border-input bg-background px-3 py-3 text-foreground outline-hidden focus:border-gold" /></label><label className="block text-sm">About text<textarea rows={4} value={translations[language]?.aboutText ?? ""} onChange={(event) => updateTranslation(language, "aboutText", event.target.value)} className="mt-2 w-full resize-y rounded-sm border border-input bg-background px-3 py-3 text-foreground outline-hidden focus:border-gold" /></label><label className="block text-sm">Services (one per line)<textarea rows={3} value={(translations[language]?.services ?? []).join("\n")} onChange={(event) => updateTranslation(language, "services", event.target.value)} className="mt-2 w-full resize-y rounded-sm border border-input bg-background px-3 py-3 text-foreground outline-hidden focus:border-gold" /></label></div>)}
         </div>
       </details>
       <button type="submit" disabled={saveMutation.isPending} className="inline-flex min-h-12 items-center rounded-sm bg-primary px-6 text-sm font-semibold text-primary-foreground transition hover:bg-gold/85 disabled:opacity-50">{saveMutation.isPending ? "Saving…" : "Save settings"}</button>

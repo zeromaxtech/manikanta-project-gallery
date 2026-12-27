@@ -17,7 +17,7 @@ export const Route = createFileRoute("/contact")({
   head: () => ({
     meta: [
       { title: "Contact — Manikanta Developers" },
-      { name: "description", content: "Call or message Manikanta Developers about apartments, villas and commercial projects." },
+      { name: "description", content: "Manikanta Developers: apartments and independent homes around Alwal, Bolarum and Hakimpet, building since the 1990s." },
       { property: "og:title", content: "Contact — Manikanta Developers" },
       { property: "og:description", content: "Start a conversation about your next space." },
       { property: "og:type", content: "website" },

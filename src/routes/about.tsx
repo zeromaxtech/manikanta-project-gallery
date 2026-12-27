@@ -17,7 +17,7 @@ export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
       { title: "About — Manikanta Developers" },
-      { name: "description", content: "Learn about the family building business and services behind Manikanta Developers." },
+      { name: "description", content: "Manikanta Developers: apartments and independent homes around Alwal, Bolarum and Hakimpet, building since the 1990s." },
       { property: "og:title", content: "About — Manikanta Developers" },
       { property: "og:description", content: "Our story and the spaces we build." },
       { property: "og:type", content: "website" },
@@ -39,6 +39,8 @@ function AboutPage() {
             <p className="text-xs uppercase tracking-[0.25em] text-gold">{t("about.kicker")}</p>
             <h1 className="mt-5 max-w-4xl font-display text-5xl leading-tight sm:text-7xl">{t("about.title")}</h1>
             <p className="mt-8 max-w-2xl text-lg leading-9 text-muted-foreground">{settings.aboutText}</p>
+            <h2 className="mt-12 font-display text-3xl text-gold">{t("legacy.title")}</h2>
+            <p className="mt-4 max-w-2xl text-lg leading-9 text-muted-foreground">{t("legacy.body")}</p>
           </Reveal>
         </section>
         <section className="border-y border-border/60 bg-surface py-20 sm:py-28">

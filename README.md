@@ -1,6 +1,6 @@
 # Manikanta Project Gallery
 
-Build a stylish, mobile-first portfolio website for "Manikanta Developers", a family building business in India. It should feel like a premium personal portfolio, but for our projects.
+Build a stylish, mobile-first portfolio website for "Manikanta Developers", a real estate builder in India working since the 1990s. It should feel like a premium personal portfolio, but for our projects.
 
 USERS
 1. Visitor (public, no login): browses projects and contacts us.
@@ -9,7 +9,7 @@ USERS
 PUBLIC SITE
 - Hero: large building photo, company name, one-line tagline, "View Projects" button
 - About: our story and services
-- Projects: Netflix-style rows grouped as Apartments, Villas, Commercial, with status (Ongoing / Completed)
+- Projects: Netflix-style rows grouped as Apartments, Independent Houses, Commercial, with status (Ongoing / Completed)
 - Project page: photo gallery, floor plan images (zoomable), description, location, room sizes in feet, 3D model viewer (.glb) or video if uploaded
 - Contact: Call and WhatsApp buttons, hidden until a number is added in admin settings. No appointment booking.
 

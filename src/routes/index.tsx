@@ -20,7 +20,7 @@ export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
       { title: "Manikanta Developers — Thoughtful spaces. Built with care." },
-      { name: "description", content: "Explore apartments, villas and commercial spaces from Manikanta Developers, a family building business in India." },
+      { name: "description", content: "Manikanta Developers: apartments and independent homes around Alwal, Bolarum and Hakimpet, building since the 1990s." },
       { property: "og:title", content: "Manikanta Developers" },
       { property: "og:description", content: "Thoughtful spaces. Built with care." },
       { property: "og:type", content: "website" },
@@ -77,6 +77,8 @@ function HomePage() {
               </div>
               <div>
                 <p className="max-w-2xl text-base leading-8 text-muted-foreground sm:text-lg">{settings.aboutText}</p>
+                <h3 className="mt-8 font-display text-2xl text-gold">{t("legacy.title")}</h3>
+                <p className="mt-3 max-w-2xl text-base leading-8 text-muted-foreground">{t("legacy.body")}</p>
                 <div className="mt-10 border-t border-border/70 pt-6">
                   <p className="text-xs uppercase tracking-[0.2em] text-gold">{t("about.services")}</p>
                   <div className="mt-5 grid gap-4 sm:grid-cols-3">

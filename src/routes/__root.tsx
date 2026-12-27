@@ -85,7 +85,7 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "Manikanta Developers — Thoughtful spaces. Built with care." },
-      { name: "description", content: "A family building business creating apartments, villas and commercial spaces in India." },
+      { name: "description", content: "Manikanta Developers: apartments and independent homes around Alwal, Bolarum and Hakimpet, building since the 1990s." },
       { name: "author", content: "Manikanta Developers" },
       { property: "og:title", content: "Manikanta Developers" },
       { property: "og:description", content: "Thoughtful spaces. Built with care." },
